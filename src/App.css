@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.job-card {
+  background: white;
+  width: 350px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px #aaa;
+}
+
+.job-card h2 {
+  color: #2563eb;
+}
+
+.job-card p {
+  font-size: 16px;
+}
